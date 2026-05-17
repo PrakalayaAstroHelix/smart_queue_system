@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Queue System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Smart Priority Queue System</h1>
+        <p>Emergency queue is handled separately. Regular queue shows estimated timings.</p>
+    </div>
+
+    <!-- FORM -->
+    <div class="card">
+        <h2>Add Customer</h2>
+        <form method="GET" action="/">
+            <input type="text" name="name" placeholder="Enter Name" required>
+
+            <select name="priority">
+                <option value="1">Emergency</option>
+                <option value="2">Senior Citizen</option>
+                <option value="3">Normal</option>
+            </select>
+
+            <select name="critical">
+                <option value="5">Criticalness 5</option>
+                <option value="4">Criticalness 4</option>
+                <option value="3" selected>Criticalness 3</option>
+                <option value="2">Criticalness 2</option>
+                <option value="1">Criticalness 1</option>
+            </select>
+
+            <select name="service">
+                <option value="10">Regular Review (10 mins)</option>
+                <option value="20">New Diagnosis (20 mins)</option>
+            </select>
+
+            <button type="submit">Add</button>
+        </form>
+
+        <form action="/clear">
+            <button class="clear-btn">Clear All</button>
+        </form>
+    </div>
+
+    <!-- EMERGENCY QUEUE -->
+    <div class="card">
+        <h2 class="emergency-title">Emergency Queue</h2>
+        <!-- EMERGENCY_DATA -->
+    </div>
+
+    <!-- REGULAR QUEUE -->
+    <div class="card">
+        <h2 class="regular-title">Regular Queue</h2>
+        <!-- REGULAR_DATA -->
+    </div>
+
+</div>
+
+</body>
+</html>

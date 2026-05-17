@@ -1,0 +1,68 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #eef2f7, #d9e7ff);
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    margin: 20px auto;
+}
+
+.header {
+    background: #1f3c88;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.clear-btn {
+    background: black;
+}
+
+.emergency-title {
+    color: red;
+}
+
+.regular-title {
+    color: blue;
+}
+
+.emergency-card {
+    background: #ffd6d6;
+    padding: 10px;
+    margin: 10px;
+}
+
+.senior-card {
+    background: #d6eaff;
+    padding: 10px;
+    margin: 10px;
+}
+
+.normal-card {
+    background: #d6ffd6;
+    padding: 10px;
+    margin: 10px;
+}
