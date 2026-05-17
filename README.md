@@ -6,6 +6,40 @@ A web-based smart queue management system built using:
 * HTML frontend
 * CSS styling
 
+---
+
+## Live Demo
+
+https://prakalayaastrohelix.github.io/smart_queue_system/
+
+---
+
+## Demo GIF
+
+![Demo](assets/demo.gif)
+
+---
+
+## Screenshots
+
+### Homepage
+
+![Homepage](assets/homepage.png)
+
+---
+
+### Emergency Queue
+
+![Emergency Queue](assets/emergency%20queue.png)
+
+---
+
+### Regular Queue
+
+![Regular Queue](assets/regular%20queue.png)
+
+---
+
 ## Features
 
 * Emergency queue handling
@@ -14,6 +48,8 @@ A web-based smart queue management system built using:
 * Local HTTP server
 * Queue management interface
 
+---
+
 ## Technologies Used
 
 * C
@@ -21,15 +57,33 @@ A web-based smart queue management system built using:
 * HTML
 * CSS
 
+---
+
 ## Project Structure
 
 SMART_QUEUE_WEB/
-│
+
+├── assets/
+
+│ ├── homepage.png
+
+│ ├── emergency queue.png
+
+│ ├── regular queue.png
+
+│ └── demo.gif
+
 ├── index.html
+
 ├── style.css
+
 ├── server.c
+
 ├── README.md
+
 └── .gitignore
+
+---
 
 ## Run Locally
 
@@ -51,13 +105,17 @@ Open browser:
 http://127.0.0.1:8080
 ```
 
+---
+
 ## Future Improvements
 
 * Database integration
 * Login system
 * Better scheduling algorithms
 * Real-time queue updates
-* Public deployment
+* Public backend deployment
+
+---
 
 ## Author
 
